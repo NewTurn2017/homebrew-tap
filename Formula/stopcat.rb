@@ -7,8 +7,8 @@
 class Stopcat < Formula
   desc "Mac cleanup TUI that stops only what you don't need, by project and AI session"
   homepage "https://github.com/NewTurn2017/stopcat"
-  url "https://github.com/NewTurn2017/stopcat/releases/download/v0.2.1/stopcat-v0.2.1-macos-universal.tar.gz"
-  sha256 "c79135c8be8620735581f4339629faaf0b6e955ac1c62d8fda564cb891f6d24b"
+  url "https://github.com/NewTurn2017/stopcat/releases/download/v0.2.2/stopcat-v0.2.2-macos-universal.tar.gz"
+  sha256 "bf5adccd350ea371ff07a4c3f059a220721cd268ec795a90a69f7da0a3665e57"
   license "MIT"
 
   depends_on :macos
